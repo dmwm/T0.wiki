@@ -15,3 +15,7 @@ After you created them you should go to the folder that contains the desired uni
 $ Python RunConfig_t.py
 Or you can run a nosetest by using:
 $ nosetests RunConfig_t 
+
+### Changing configuration settings for unit tests
+
+For any change on T0 or WMCore configuration involving the tests, patches should be deployed after the changes have been done to ensure that they affect the tests. 
