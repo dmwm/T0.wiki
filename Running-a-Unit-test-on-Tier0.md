@@ -1,21 +1,22 @@
 # Running a Unit test on Tier0
 
-For a proper run of the existing unit tests, a virtual machine should be used, such as vocms015 or vocms047.
+To run Tier0 Unit tests, you need to have access to our secrets files, which means the tests must be run from our VMs. All you need to do is set the proper environment by sourcing the following scripts:
 
-You need to wipe out the database that you are going to use for it, and that process can be done by using 00_wipe_t0ast on a virtual machine.
+source /data/tier0/srv/wmagent/current/apps/t0/etc/profile.d/init.sh
+source /data/tier0/admin/env_unit.sh [WMCORE_PATH]
 
-Then you need to export your certifications and keys. Also you will need to locate the database, the couch url and the wmagent configuration file.
+By default, the scripts will set PYTHONPATH to point to the WMCore libraries currently deployed in the node's agent. If you want to test WMCore changes, you need to either patch the current deployment (you can use 00_patches.sh), or provide the path to the WMCore repository whose code you want to use. These scripts will alsos set the following env variables:
+* WMAGENT_SECRETS_LOCATION
+* X509_USER_CERT
+* X509_USER_KEY
+* PYTHONPATH
+* LD_LIBRARY_PATH
+Keep them in mind in case you need to modify their variables.
 
-There are some necessary variables that will be defined by exporting host and user certifications.
-Some very convenient variables can be obtained by exporting routes for installation, configuration and management.
-And some special Tier0 variables are created when you define a Python path and source the initial variables.
+Before running the tests, you need to wipe out the database that you are going to use for it (you can use 00_wipe_t0ast). Then you can just simply run the unit tests from the copy of the tier0 repo you're working on. For this you can simply use python, or testing tools like nosetests. For example:
 
-These variables are summarized on env_unit.sh located on vocms015
-After you created them you should go to the folder that contains the desired unit test, such as RunConfig_t.py and run it directly with Python like this:
-$ Python RunConfig_t.py
-Or you can run a nosetest by using:
-$ nosetests RunConfig_t 
+$ Python Tier0Feeder_t.py
+$ nosetests Tier0Feeder_t.py
+$ nosetests Tier0Feeder_t.py:Tier0FeederTest.test05
 
-### Changing configuration settings for unit tests
 
-For any change on T0 or WMCore configuration involving the tests, patches should be deployed after the changes have been done to ensure that they affect the tests. 
