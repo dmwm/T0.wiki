@@ -9,7 +9,7 @@ While developing for T0, you will have te following tools at your disposition:
 
 * [[Unit Tests: | Running-a-Unit-test-on-Tier0]] The first way to test that your code works properly, if to check if it passes T0 unit test. You can find them in the `test/` folder of this repo.
 
-* Replay: After passing the unit tests, you should be able to successfully run a replay using your changes. Yo can use the last available replay configuration, availables in [ReplayOfflineConfiguration.py](https://github.com/dmwm/T0/blob/master/etc/ReplayOfflineConfiguration.py).
+* Replay: After passing the unit tests, you should be able to successfully run a replay using your changes. You can use the last available replay configuratio in [ReplayOfflineConfiguration.py](https://github.com/dmwm/T0/blob/master/etc/ReplayOfflineConfiguration.py).
 
 ## Procedure
 
