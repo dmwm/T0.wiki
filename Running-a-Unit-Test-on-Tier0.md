@@ -23,4 +23,7 @@ Before running the tests, you need to wipe out the database that you are going t
 
 `$ nosetests Tier0Feeder_t.py:Tier0FeederTest.test05`
 
+### Useful links
+* https://nose.readthedocs.io/en/latest/usage.html
+
 
