@@ -17,7 +17,7 @@ Keep them in mind in case you need to modify their variables.
 
 Before running the tests, you need to wipe out the database that you are going to use for it (you can use 00_wipe_t0ast). Then you can just simply run the unit tests from the copy of the tier0 repo you're working on. For this you can simply use python, or testing tools like nosetests. For example:
 
-`$ Python Tier0Feeder_t.py`
+`$ python Tier0Feeder_t.py`
 
 `$ nosetests Tier0Feeder_t.py`
 
