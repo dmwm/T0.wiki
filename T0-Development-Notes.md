@@ -18,7 +18,7 @@ While developing for T0, you will have te following tools at your disposition:
 2. It's time to code. Use the tools at your disposition to make sure the code you produce is working correctly. Sometimes, our existing code is difficult to read, specially if you lack knowledge of the regular submission procedure. Don't hesitate asking for guidance.
 
 2. Sometimes, while developing, the commits history can get a bit messy. While that's ok for the development, we would like to keep master branch's history as clean as possible, so it is easier to traceback changes. So, please make sure to reduce the number of commits you create for every new feature (hopefully only one commit for every new development). You may find these information useful:
-* [how to squash commits](https://steveklabnik.com/writing/how-to-squash-commits-in-a-github-pull-request)
-* * [Git Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
+    * [how to squash commits](https://steveklabnik.com/writing/how-to-squash-commits-in-a-github-pull-request)
+    * [Git Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
 
 3. Once you consider your development branch is ready, create a PR towards dmwm/t0 master branch. The PR will automatically undergo Syntax and Unit tests. You can also request a containerized replay test. Then, ask for reviews from the admins.
