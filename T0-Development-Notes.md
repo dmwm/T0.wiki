@@ -5,7 +5,7 @@ T0 Agent is build upon [WMAgent](https://github.com/dmwm/WMCore/wiki/WMAgent), s
 ## Available tests
 While developing for T0, you will have te following tools at your disposition:
 
-* Pylint Tests: We are slowly trying to improve our code to comply to WMCore conventions. For that, we are using pylint to check syntax following WMCore's `.pylintrc` file. Please try to produce code that complies with the starndar, and fix existing warnings when possible.
+* Pylint Tests: We are slowly trying to improve our code to comply to WMCore conventions. For that, we are using pylint to check syntax following WMCore's `.pylintrc` file. Please try to produce code that complies with the standard, and fix existing warnings when possible.
 
 * [[Unit Tests: | Running-a-Unit-test-on-Tier0]] The first way to test that your code works properly, if to check if it passes T0 unit test. You can find them in the `test/` folder of this repo.
 
