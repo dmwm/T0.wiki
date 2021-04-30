@@ -7,7 +7,7 @@ While developing for T0, you will have te following tools at your disposition:
 
 * [[Syntax Tests|Running-Syntax-Checks]]: We are slowly trying to improve our code to comply to WMCore conventions. For that, we are using pylint to check syntax following WMCore's `.pylintrc` file. Please try to produce code that complies with the standard, and fix existing warnings when possible.
 
-* [[Unit Tests: | Running-a-Unit-test-on-Tier0]] The first way to test that your code works properly, if to check if it passes T0 unit test. You can find them in the `test/` folder of this repo.
+* [[Unit Tests: | Running-T0-Unit-Tests]] The first way to test that your code works properly, if to check if it passes T0 unit test. You can find them in the `test/` folder of this repo.
 
 * Replay: After passing the unit tests, you should be able to successfully run a replay using your changes. You can use the last available replay configuration in [ReplayOfflineConfiguration.py](https://github.com/dmwm/T0/blob/master/etc/ReplayOfflineConfiguration.py).
 
