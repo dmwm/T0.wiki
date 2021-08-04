@@ -1,11 +1,10 @@
-# T0 Data lifetime
-## Data creation:
+## Data creation
 All data blocks that the agent creates are subscribed by [RucioInjector's insertBlockRules()](https://github.com/dmwm/WMCore/blob/7e6a0e5a8c9b75a8f8045c18d89cc362ff12dba0/src/python/WMComponent/RucioInjector/RucioInjectorPoller.py#L215). The rules bind the block files to the storage site in which they were created (Usually T0_CH_CERN_Disk).
 
-## Data subscription:
+## Data subscription
 T0 configurations defines up to 3 end point site to send every new dataset (Rucio container) that the agent creates. [RucioInjector's insertContainerRules()](https://github.com/dmwm/WMCore/blob/7e6a0e5a8c9b75a8f8045c18d89cc362ff12dba0/src/python/WMComponent/RucioInjector/RucioInjectorPoller.py#L409) takes care of createing the rules to tranfer the data to those destinations.
 
-## Data deletion:
+## Data deletion
 Data that's no longer needed is deleted by [RucioInjector's deleteBlocks()](https://github.com/dmwm/WMCore/blob/7e6a0e5a8c9b75a8f8045c18d89cc362ff12dba0/src/python/WMComponent/RucioInjector/RucioInjectorPoller.py#L325). Deletable blocks are first fetched [querying the database](https://github.com/dmwm/WMCore/blob/master/src/python/WMComponent/RucioInjector/Database/MySQL/GetDeletableBlocks.py). The query checks for the following conditions:
 * Block status is 'Closed'.
 * Block's container has been subscribed.
