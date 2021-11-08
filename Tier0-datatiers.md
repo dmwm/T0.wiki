@@ -7,7 +7,7 @@
 ## Express
 **Streamer files:** (See above).
 
-**FEVT/FEVTHLTALL:** Output of `StreamExpress, ExpressCosmics, HLTMonitor` workflows
+**FEVT/FEVTHLTALL:** `Full Event` data (RAW+RECO)Output of `StreamExpress`, `ExpressCosmics`, `HLTMonitor` workflows
 * Interested groups: HLT, Tracker
 
 **ALCARECO:** Output of `ExpressAlignment` workflows
@@ -26,15 +26,18 @@
 * Interested groups: RC
 
 ## PromptReco
-**RAW:** (See above)
+**RAW:** (See above). Input for Prompt Reconstruction.
 
-**DQM:** 
+**USER:**
+* Interested groups: 
+
+**DQM:** Data Quality Management datatier.
 * Interested groups: DQM
 
-**RAW-RECO:**
+**RAW-RECO(FEVT):** Data after reconstruction alongside RAW data.
 
-**AOD:** Analysis Object Data.
+**AOD:** Analysis Object Data. Derived from RECO data,they provide a more compact format for Physics Analysis.
 
-**MINIAOD:** Mini Analysis Object Data. Reduced size/event compared to AOD.
+**MINIAOD:** Mini Analysis Object Data. Derived from AOD but with reduced size/event.
 
 **NANOAOD:** (Coming soon)
