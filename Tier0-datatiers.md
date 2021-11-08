@@ -16,19 +16,25 @@
 **RAW(Express version):** Output of `Calibration` workflows
 * Interested groups: AlCa
 
-**Conditions files (HarvestCondition):** Output of the PCL process. 
+**DQM:** 
+* Interested groups: DQM
+
+**Conditions files (HarvestCondition):** PCL files to be uploaded to CondDB. 
 * Interested groups: AlCaDB
 
-**Beamspot files (HarvestLumi)** Output of the PCL process
+**Beamspot files (HarvestLumi)** Output of the Beamspot fit process during PCL.
 * Interested groups: RC
 
 ## PromptReco
 **RAW:** (See above)
 
+**DQM:** 
+* Interested groups: DQM
+
 **RAW-RECO:**
 
-**AOD:**
+**AOD:** Analysis Object Data.
 
-**MINIAOD:**
+**MINIAOD:** Mini Analysis Object Data. Reduced size/event compared to AOD.
 
 **NANOAOD:** (Coming soon)
