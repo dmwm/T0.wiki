@@ -10,7 +10,7 @@
 **FEVT/FEVTHLTALL:** `Full Event` data (RAW+RECO)Output of `StreamExpress`, `ExpressCosmics`, `HLTMonitor` workflows
 * Interested groups: HLT, Tracker
 
-**ALCARECO:** Output of `ExpressAlignment` workflows
+**ALCARECO:** Alignment and Calibration Reconstructed files. Output of `ExpressAlignment` workflows
 * Interested groups: AlCa
 
 **RAW(Express version):** Output of `Calibration` workflows
